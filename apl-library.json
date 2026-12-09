@@ -1,18 +1,19 @@
 {
-  "name": "borb",
-  "version": "1.0.0",
-  "title": "مكتبة borb للغة APL",
-  "description": "إنشاء وقراءة PDF. كلمات عربية للغة APL تلف حزمة borb.",
-  "entry": "borb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "borb"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "borb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-borb"
+ "name": "borb",
+ "version": "1.0.0",
+ "title": "مكتبة borb للغة APL",
+ "description": "إنشاء وقراءة PDF. كلمات عربية للغة APL تلف حزمة borb.",
+ "entry": "borb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "borb"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "borb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-borb",
+ "package": "borb"
 }
